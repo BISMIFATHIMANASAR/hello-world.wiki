@@ -10,3 +10,5 @@ The main techniques used in the detection of deepfake forgery is using soft biom
 ## GENERATIVE ADVERSARIAL NETWORK (GAN)
 As already mentioned, GAN is a combination of generator ad discriminator which works together by putting their algorithm against each other to improve the accuracy of AI system. It automatically generate objects that typically require human creativity. It could helps to improve AI algorithm used for discriminating fake objects from the real things and improve its result for detecting objects in poor images or speech in noise environment.
 The main benefit of GANs is that the neural network only interprets the world though the lens of its training data but it develop a deeper understanding of the world by generating new data and learning though the process. 
+# LITERATURE SURVEY 
+## NOISE ENHANCEMENT
