@@ -10,7 +10,8 @@ been manipulated [Matsakis, 2018].
 Here they developed an automated deepfake detection technique where they use uses a convolutional
 neural network (CNN) to extract frame-level features which is then used to train a recurrent neural network
 (RNN) that learns to classify if a video has been subject
-to manipulation or not.Here they uses a set of encoder-decoder with shared weight for encoder network which is used in the training and generation phase of the Deepfake video.
+to manipulation or not.Here they uses a set of encoder-decoder with shared weight for encoder network which have been widely applied for dimensionality reduction and image
+compression, is used in the training and generation phase of the Deepfake video.
 ### challenges in using Encoder-Decoder combination.
 1. Lack of temporal awareness is the source of
 multiple anomalies:Because
@@ -35,3 +36,37 @@ This usually consist of a CNN for frame feature extraction and LSTM for temporal
 ## A Review of Video Forgery and Its Detection (2018)
 Here they give up a brief knowledge on the video forgery, different types of video forgery and its detection both active method including digital watermarking and digital signature and the general passive method comprises of Frame Extraction, Feature Extraction followed by Overlapping Block Matching which culminates into final decisive step that gives output result about Forgery Detection and its location.
 ## Exposing DeepFake Videos By Detecting Face Warping Artifacts (2019)
+Here they  proposed a method based on the observations that current DeepFake algorithm can only generate images of limited resolutions, which need to be further warped to match
+the original faces in the source video. Such transforms leave
+distinctive artifacts (RESOLUTION INCONSISTENCY) in the resulting DeepFake videos, and
+we show that they can be effectively captured by convolutional neural networks (CNN). 
+### Advantage:
+1. Less time consuming and resource demanding
+2. More Robust.
+## Deep Learning for Deepfakes Creation and Detection (25th sep 2018)
+Here they present a survey of different algorithm for creation and detection of deepfake. The first attempt of deepfake creation was FakeApp, developed by a Reddit user using
+auto encoder-decoder pairing structure. In that method, the auto encoder extracts latent features of
+face images and the decoder is used to reconstruct the face images. To swap faces between source images
+and target images, there is a need of two encoder-decoder pairs where each pair is used to train on an image
+set, and the encoder's parameters are shared between two network pairs. In other words, two pairs have the
+same encoder network. two tables are important
+## On the Generalization of GAN Image Forensics (2019)
+In this paper, they use the pre-processed image of the authentic and the fake ones to train the CNN network. By applying similar image level pre-processing to both real and fake images, unstable low
+level noise cues are destroyed, and the forensics model is forced to learn
+more intrinsic features to classify the generated and real face images. A key difference of this method from other GAN
+related methods is that here they use an image pre-processing step in the training stage
+to destroy low level unstable artifact of GAN images and force the forensics
+discriminator to focus on more intrinsic forensic clues. Here by doing so they improve the generalization capabilities. This approach was difficult to implement and has got only some preliminary results.
+## Fake News Detection using Convolution Neural Network in Deep Learning (2019)
+In this paper, they explored the different Machine learning models like Naïve Bayes, K nearest neighbors, Decision tree, Random forest and Deep Learning networks like Shallow Convolutional Neural Networks (CNN), Very Deep Convolutional Neural Network (VDCNN), Long Short-Term Memory Network (LSTM), Gated Recurrent Unit Network (GRU),
+Combination of Convolutional Neural Network with Long Short-Term Memory (CNN-LSTM) and Convolutional
+Neural Network with Gated Recurrent Unit (CNN-LSTM). They also explored the benefit of feature extraction, features
+like n-gram, TF-IDF features were extracted, the effective of word embedding’s and word2vec features in Deep Neural networks and also explored the use of select best and chi2 for
+feature extraction in Machine learning model.
+## Hybrid LSTM and Encoder-Decoder Architecture for Detection of Image Forgeries (2019)
+This paper proposes a high-confidence manipulation localization architecture which utilizes resampling features (used to capture
+artifacts like JPEG quality loss, up sampling, down sampling, rotation, and shearing), Long-Short Term Memory (LSTM) cells, and encoder-decoder network to distinguish whether the specific region of the image is manipulated or not. Here they use a spatial map and the frequency domain correlation to determine the discriminative characteristics of the manipulated and non manipulated regions by combining the effort of LSTM and Encoder network.Finally, decoder network learns the mapping from low-resolution feature maps to pixel-wise predictions for image tamper detection. Through this work, they also present a dataset that can be used in further research work on media forensics. With several experiment conducted with different dataset, they brought up to a conclusion that their scheme was efficiently segment various types of manipulations including copy-move, object removal and splicing.
+## Recurrent Convolutional Strategies for Face Manipulation Detection in Videos
+
+
+
