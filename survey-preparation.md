@@ -66,7 +66,13 @@ feature extraction in Machine learning model.
 ## Hybrid LSTM and Encoder-Decoder Architecture for Detection of Image Forgeries (2019)
 This paper proposes a high-confidence manipulation localization architecture which utilizes resampling features (used to capture
 artifacts like JPEG quality loss, up sampling, down sampling, rotation, and shearing), Long-Short Term Memory (LSTM) cells, and encoder-decoder network to distinguish whether the specific region of the image is manipulated or not. Here they use a spatial map and the frequency domain correlation to determine the discriminative characteristics of the manipulated and non manipulated regions by combining the effort of LSTM and Encoder network.Finally, decoder network learns the mapping from low-resolution feature maps to pixel-wise predictions for image tamper detection. Through this work, they also present a dataset that can be used in further research work on media forensics. With several experiment conducted with different dataset, they brought up to a conclusion that their scheme was efficiently segment various types of manipulations including copy-move, object removal and splicing.
-## Recurrent Convolutional Strategies for Face Manipulation Detection in Videos
+## Recurrent Convolutional Strategies for Face Manipulation Detection in Video (2018)
+Here in this paper, they uses a combination of variations in RNN models along with domain specific face pre-processing techniques through extensive experimentation to obtain state-of-the-art performance on publicly available video based facial manipulation benchmarks generated through FakeApp, Face2Face and FaceSwap and the evaluation shows an accuracy of 4.55%.
+## Video content authentication techniques: a comprehensive survey (2017)
+This paper gives a detailed survey on the various passive-blind video content authentication,
+with primary focus on forgery/tamper detection,video re-capture and phylogeny detection, and video anti-forensics
+and counter anti-forensics. They provide an overview of all the recent techniques that will be helpful for all researchers and practitioners already working in the field of digital video forensics. Along with the analysis of each technique’s most consequential drawbacks and practical advantages, the limitations that need to be overcome in the long-term perspective and some open issues that require immediate attention have also been discussed. They have also explored some of the interconnected domains such as video up-conversion, phylogeny, and re-capture detection.
+
 
 
 
