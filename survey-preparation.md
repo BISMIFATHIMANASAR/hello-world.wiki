@@ -72,6 +72,16 @@ Here in this paper, they uses a combination of variations in RNN models along wi
 This paper gives a detailed survey on the various passive-blind video content authentication,
 with primary focus on forgery/tamper detection,video re-capture and phylogeny detection, and video anti-forensics
 and counter anti-forensics. They provide an overview of all the recent techniques that will be helpful for all researchers and practitioners already working in the field of digital video forensics. Along with the analysis of each technique’s most consequential drawbacks and practical advantages, the limitations that need to be overcome in the long-term perspective and some open issues that require immediate attention have also been discussed. They have also explored some of the interconnected domains such as video up-conversion, phylogeny, and re-capture detection.
+## Capsule-Forensics: Using Capsule Networks to detect Forged Images and Videos (2018)
+Here in this paper, they use a capsule network to detect various kinds of spoofs, from replay
+attacks using printed images or recorded videos to computer generated videos using deep convolutional neural networks. This experiment brings up the feasibility of generating a common detection technique which can be used to detect the forgery in the videos as well as images. Here the capsule network can be used in domain along with computer vision where they use random noise samples in the training phase. The main aim of this work to protect the random samples against machine attacks as well as mixed attacks.
+## Unsupervised Representation Learning with Deep Convolution Generative Adversarial Networks (2016)
+Here they give up a deep convolution neural network and brings up the advancement in the unsupervised learning when compared to the supervised machine learning like the convolutional neural network along which has seen huge adoption in computer vision applications.
+## Active Generative Adversarial Network for Image Classification (2019)
+Active learning is an approach to acquire annotations for data from a human reactions by selecting informative samples with a high probability to enhance performance. This model is implemented to generate a labels to the data in a cheaper manner. Here for each samples a reward will be assigned by the classifier trained with these pre-existing labels and these rewards can be used to guide a conditional GAN to generate informative samples with a higher
+probability for a certain label. Finally with the evaluation of this model, the the effectiveness of the model can be estimated showing that the generated samples are capable of improving the classification performance in popular image classification tasks.
+## Swapped Face Detection using Deep Learning and Subjective Assessment (2019)
+
 
 
 
