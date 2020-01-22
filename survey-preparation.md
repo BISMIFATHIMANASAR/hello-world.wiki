@@ -81,7 +81,8 @@ Here they give up a deep convolution neural network and brings up the advancemen
 Active learning is an approach to acquire annotations for data from a human reactions by selecting informative samples with a high probability to enhance performance. This model is implemented to generate a labels to the data in a cheaper manner. Here for each samples a reward will be assigned by the classifier trained with these pre-existing labels and these rewards can be used to guide a conditional GAN to generate informative samples with a higher
 probability for a certain label. Finally with the evaluation of this model, the the effectiveness of the model can be estimated showing that the generated samples are capable of improving the classification performance in popular image classification tasks.
 ## Swapped Face Detection using Deep Learning and Subjective Assessment (2019)
-
+In this paper, they proposed a face swapping detection system using deep learning which shows 96% positive result with few false alarms. when compared with the other existing systems, along with the detection of the face swapping this model also evaluate the uncertainty in each prediction which is very much critical in evaluation of the performance of the system. Inorder to improve this predictability, they have set a website to review the human response over the dataset by collecting pairwise comparisons of images from human subjects.Based on these comparisons, images are ranked from most real to most fake. Then this ranking is compared with the outputs from our automatic model, showing good, but imperfect, correspondence with linear correlations greater than 0.75. This experiment results shows that this proposed model is much better when compared to the existing systems.
+ 
 
 
 
