@@ -43,7 +43,7 @@ we show that they can be effectively captured by convolutional neural networks (
 ### Advantage:
 1. Less time consuming and resource demanding
 2. More Robust.
-## [5] Deep Learning for Deepfakes Creation and Detection (25th sep 2018)
+## [5] Deep Learning for Deepfakes Creation and Detection (25th sep 2019)
 Here they present a survey of different algorithm for creation and detection of deepfake. The first attempt of deepfake creation was FakeApp, developed by a Reddit user using
 auto encoder-decoder pairing structure. In that method, the auto encoder extracts latent features of
 face images and the decoder is used to reconstruct the face images. To swap faces between source images
